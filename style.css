@@ -961,8 +961,66 @@ noscript {
   transform: translateY(-7px) translateX(-7px);
 }
 
-.resume-btn {
+.resume-wrap {
+  position: relative;
+  display: inline-block;
   margin-top: 25px;
+  z-index: 20;
+}
+
+.resume-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 130px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: 14px;
+  background: linear-gradient(82.3deg, #965de9 10.8%, #6358ee 94.3%);
+  box-shadow: 2px 6px 18px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+
+.resume-menu::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+}
+
+.resume-wrap:hover .resume-menu,
+.resume-wrap:focus-within .resume-menu,
+.resume-wrap.open .resume-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.resume-menu li {
+  padding: 8px 14px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.resume-menu li:hover,
+.resume-menu li:focus {
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+}
+
+.resume-btn {
   justify-content: flex-start;
   width: 45px;
   height: 45px;

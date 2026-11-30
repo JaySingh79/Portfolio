@@ -498,7 +498,8 @@ What are you doing here?! you sneaky developer...
               </p>
 
               <!-- Resume button -->
-              <button class="resume-btn" id="resume-btn" onclick="openURL()">
+              <div class="resume-wrap" id="resume-wrap">
+              <button class="resume-btn" id="resume-btn" aria-haspopup="true">
                 <div class="sign">
                   <svg viewBox="0 0 640 512">
                     <path
@@ -509,6 +510,12 @@ What are you doing here?! you sneaky developer...
 
                 <div class="text">Resume</div>
               </button>
+              <ul class="resume-menu" role="menu">
+                <li role="menuitem" tabindex="0" data-pdf="src/pdf/Jay_Resume_GenAI_DS_9_Nov.pdf">GenAI</li>
+                <li role="menuitem" tabindex="0" data-pdf="src/pdf/Resume ML_Vision_9_Nov.pdf">DS+Speech</li>
+                <li role="menuitem" tabindex="0" data-pdf="src/pdf/Resume ML_Vision_RL_PPO_9_Nov.pdf">DS+RL</li>
+              </ul>
+              </div>
             </div>
 
             <div class="dp" data-aos="fade-up">
@@ -1183,13 +1190,6 @@ What are you doing here?! you sneaky developer...
       AOS.init();
     </script>
 
-    <script>
-      function openURL() {
-        var url = "src/pdf/Resume ML_Vision_RL_PPO 7th Aug.pdf";
-
-        window.open(url, "_blank");
-      }
-    </script>
 
     <script>
       const cursorInner = document.getElementById("cursor-inner");
