@@ -1,0 +1,36 @@
+# Jay Singh
+> IIT Kharagpur graduate and Data Scientist specializing in Generative AI, Production Agentic Systems, Document Intelligence, Speech/Vision ML, and Reinforcement Learning.
+
+## Profile
+- [Portfolio Home](https://jaysingh.vercel.app/): Main portfolio page for Jay Singh, Data Scientist (GenAI, Speech, RL).
+- [Full Markdown Profile](https://jaysingh.vercel.app/llms-full.txt): Complete single-file markdown of work experience, projects, achievements, skills, and resumes.
+- [Markdown Twin](https://jaysingh.vercel.app/index.md): Clean markdown version of the homepage.
+- [Structured Portfolio JSON](https://jaysingh.vercel.app/agent/portfolio.json): Machine-readable JSON dataset powering the site's WebMCP tools.
+
+## Resumes
+- [GenAI Resume](https://jaysingh.vercel.app/src/pdf/Jay_Resume_GenAI_DS_9_Nov.pdf): Generative AI, Production Agentic Systems, RAG, LLM Pipelines, Data Science.
+- [DS+Speech Resume](https://jaysingh.vercel.app/src/pdf/Resume%20ML_Vision_9_Nov.pdf): Data Science, Speech, Vision, Deep Learning, Production ML.
+- [DS+RL Resume](https://jaysingh.vercel.app/src/pdf/Resume%20ML_Vision_RL_PPO_9_Nov.pdf): Data Science, Reinforcement Learning (RL, PPO, RLHF), Vision, Deep Learning.
+
+## Projects
+- [Agentic Commerce](https://github.com/JaySingh79/Agentic-Commerce): A chat application with an end-to-end shopping experience, from product profiling to final payment.
+- [Transformer-Model-From-Scratch](https://github.com/JaySingh79/Transformer-Model-From-Scratch): Replication of the "Attention Is All You Need" paper from scratch.
+- [Reinforcement Learning with Human Feedback Prototype](https://github.com/JaySingh79/RLHF-Prototype-Reward-Bench): A prototype of a reward model and its working in RLHF on the Reward Bench dataset.
+- [RNN / LSTM Foundations](https://github.com/JaySingh79/RNN_LSTM-from-Scratch): Implementation showing how RNN and LSTM function under the hood in plain Python code.
+- [Semantic and LLM based Search/Reranker](https://github.com/JaySingh79/Semantic-and-LLM-based-Retrieval-Ranking): Semantic and LLM-based retrieval and reranking comparison against traditional search indexers and rankers.
+- [Multi Agentic Interviewer](https://github.com/JaySingh79/Agentic-Recruiter): A multi-agentic resume parser and interviewer for real-time technical interviews.
+
+## Experience
+- AI Intern (Research) at Pibit AI (YC W21) (Jan 2026 - May 2026): Built a loss run document page classification pipeline as middleware for a multi-agentic loss run extraction system.
+- ML Intern at Pascal AI Labs (Nov 2025 - Dec 2025): Architected DFR-Tracer, an AI forensic reconciliation engine detecting financial restatements across SEC 10-K filings, cutting audit time from ~4h to <2m.
+- B.Tech Research Project at CSE IIT Kharagpur (Dec 2024 - Apr 2025): Enhancing Intrusion Detection System using Zero-Shot Federated Learning (85.45% unknown attack prediction accuracy).
+- Data Scientist at Symx AI (Sep 2024 - Feb 2025): Built Weibull + XGBoost predictive maintenance ensemble (87% accuracy, -14% maintenance cost, -50% downtime).
+- Data Science Intern at Innovaccer (Jun 2024 - Aug 2024): Advanced NLP semantics for Innovaccer's Sara AI from NLTK to fine-tuned transformer models (GTR-T5, Flan-T5 XL) over single/multi-GPU.
+- ML Intern at Affine (Apr 2024 - Jul 2024): Architected a 220M T5 pipeline with FP16 and gradient checkpointing (~55% GPU memory reduction) and LoRA fine-tuning (+1.7 BLEU/ROUGE-L, -40% GPU hours).
+- Research Associate at Cambridge Judge Business School (May 2023 - Sep 2023): Developed an AI-driven Startup Portal using Groq API for SWOT analysis (+40% decision efficiency).
+
+## Links
+- [GitHub](https://github.com/JaySingh79): Open-source AI, LLM, RL, and agentic repositories.
+- [LinkedIn](https://www.linkedin.com/in/jay-singh-data-scientist/): Professional profile and work history.
+- [Kaggle](https://www.kaggle.com/jaysingh79): Kaggle Expert profile and notebooks.
+- [Email](mailto:jays.iitkgp@gmail.com): Direct contact email (jays.iitkgp@gmail.com).

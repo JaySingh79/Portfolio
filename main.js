@@ -3,10 +3,8 @@ var audio=document.getElementById("audioPlayer"),loader=document.getElementById(
 (function () {
   const wrap = document.getElementById('resume-wrap');
   if (!wrap) return;
-  const open = (li) => window.open(li.dataset.pdf, '_blank');
-  wrap.querySelectorAll('.resume-menu li').forEach((li) => {
-    li.addEventListener('click', () => { open(li); wrap.classList.remove('open'); });
-    li.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') open(li); });
+  wrap.querySelectorAll('.resume-menu a').forEach((a) => {
+    a.addEventListener('click', () => { wrap.classList.remove('open'); });
   });
   document.getElementById('resume-btn').addEventListener('click', (e) => { e.stopPropagation(); wrap.classList.toggle('open'); });
   document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) wrap.classList.remove('open'); });

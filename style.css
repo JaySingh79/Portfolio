@@ -1005,17 +1005,23 @@ noscript {
 }
 
 .resume-menu li {
+  list-style: none;
+}
+
+.resume-menu a {
+  display: block;
   padding: 8px 14px;
   color: #fff;
   font-weight: 600;
+  text-decoration: none;
   border-radius: 10px;
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.2s;
 }
 
-.resume-menu li:hover,
-.resume-menu li:focus {
+.resume-menu a:hover,
+.resume-menu a:focus {
   background: rgba(255, 255, 255, 0.22);
   outline: none;
 }

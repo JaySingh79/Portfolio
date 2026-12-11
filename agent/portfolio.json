@@ -1,0 +1,218 @@
+{
+  "profile": {
+    "name": "Jay Singh",
+    "headline": "Data Scientist (GenAI, Speech, RL)",
+    "summary": "IIT Kharagpur graduate and Data Scientist specializing in Generative AI, Production Agentic Systems, Document Intelligence, Speech/Vision ML, and Reinforcement Learning.",
+    "location": "India",
+    "education": [
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "B.Tech in CSE (Research Project under Prof. Pabitra Mitra)",
+        "end": "2025"
+      }
+    ],
+    "canonicalUrl": "https://jaysingh.vercel.app",
+    "updated": "2026-12-12"
+  },
+  "workExperience": [
+    {
+      "company": "Pibit AI (YC W21)",
+      "role": "AI Intern (Research)",
+      "duration": "Jan 2026 - May 2026",
+      "start": "2026-01",
+      "end": "2026-05",
+      "location": "Bengaluru, India",
+      "domains": ["genai", "agents", "document-intelligence", "ocr", "nlp"],
+      "tech": ["LLM", "Textract", "Azure OCR", "S3", "Streamlit", "Regex-NLP", "IDF"],
+      "work": [
+        "Built a loss run document page classification pipeline as middleware for a multi-agentic loss run extraction system.",
+        "Combined regex-NLP LLM extraction parsing, IDF inverted-index retrieval, and dependency-chain reasoning, reaching 94.2% accuracy across 850+ template labels and 2k+ GT.",
+        "Built Global PDF Handler and S3/Textract/Azure OCR pipeline with batched CoT/IoT LLM parsing and low token consumption."
+      ]
+    },
+    {
+      "company": "Pascal AI Labs",
+      "role": "ML Intern",
+      "duration": "Nov 2025 - Dec 2025",
+      "start": "2025-11",
+      "end": "2025-12",
+      "location": "Remote",
+      "domains": ["genai", "agents", "rag", "search", "fintech"],
+      "tech": ["LangGraph", "pgvector", "HNSW", "Gemini 3.0 Flash", "BM25", "RAG"],
+      "work": [
+        "Architected DFR-Tracer, an AI forensic reconciliation engine detecting financial restatements across SEC 10-K filings, cutting audit time from ~4h to <2m.",
+        "Engineered fuzzy schema alignment with vector embeddings and pgvector HNSW (>90% accuracy) plus a bitemporal fact lineage graph across 7+ years of filings.",
+        "Deployed citation-validated footnote extraction with Gemini 3.0 Flash, hybrid BM25 + semantic reranking, and a hallucination rejection loop."
+      ]
+    },
+    {
+      "company": "CSE IIT Kharagpur",
+      "role": "B.Tech Research Project",
+      "duration": "Dec 2024 - Apr 2025",
+      "start": "2024-12",
+      "end": "2025-04",
+      "location": "Kharagpur, India",
+      "domains": ["research", "federated-learning", "security", "genai", "deep-learning"],
+      "tech": ["Federated Learning", "Llama-7B-chat", "Bayesian Optimization", "Neural Networks", "Embeddings"],
+      "work": [
+        "Enhancing Intrusion Detection System using Zero-Shot Federated Learning (85.45% unknown attack prediction accuracy).",
+        "Prompted Llama-7B-chat on 60k entries and built a 768-dim CAPEC MITRE attack embedding corpus.",
+        "Trained a 70k+ parameter client-server federated DNN optimized via Bayesian Optimization."
+      ]
+    },
+    {
+      "company": "Symx AI",
+      "role": "Data Scientist",
+      "duration": "Sep 2024 - Feb 2025",
+      "start": "2024-09",
+      "end": "2025-02",
+      "location": "Remote",
+      "domains": ["data-science", "rl", "nlp", "predictive-maintenance"],
+      "tech": ["XGBoost", "Weibull", "DistilBERT", "LDA", "Deep Q-Networks", "Genetic Algorithms"],
+      "work": [
+        "Built Weibull + XGBoost predictive maintenance ensemble (87% accuracy, -14% maintenance cost, -50% downtime).",
+        "Developed DistilBERT + LDA pipeline over 10M+ maintenance records (92% precision in spare parts forecasting).",
+        "Implemented Genetic Algorithms + Deep Q-Networks for fleet optimization (9% fuel reduction)."
+      ]
+    },
+    {
+      "company": "Innovaccer",
+      "role": "Data Science Intern",
+      "duration": "Jun 2024 - Aug 2024",
+      "start": "2024-06",
+      "end": "2024-08",
+      "location": "Noida, India",
+      "domains": ["genai", "rag", "nlp", "healthcare"],
+      "tech": ["LangChain", "GPT-4o", "Milvus", "ColBERT", "GTR-T5", "Flan-T5 XL", "Multi-GPU"],
+      "work": [
+        "Advanced NLP semantics for Innovaccer's Sara AI from NLTK to fine-tuned transformer models (GTR-T5, Flan-T5 XL) over single/multi-GPU.",
+        "Built RAG pipeline with GPT-4o, Milvus vector DB, gte-large, and ColBERT multi-vector retrieval.",
+        "Implemented asynchronous model chaining with CoT, zero-shot, and few-shot prompting."
+      ]
+    },
+    {
+      "company": "Affine",
+      "role": "ML Intern",
+      "duration": "Apr 2024 - Jul 2024",
+      "start": "2024-04",
+      "end": "2024-07",
+      "location": "Remote",
+      "domains": ["genai", "mlops", "optimization", "nlp"],
+      "tech": ["T5", "LoRA", "FP16", "bitsandbytes", "ONNX Runtime", "Kubeflow", "MLflow", "Triton"],
+      "work": [
+        "Architected a 220M T5 pipeline with FP16 and gradient checkpointing (~55% GPU memory reduction) and LoRA fine-tuning (+1.7 BLEU/ROUGE-L, -40% GPU hours).",
+        "Applied 8-bit quantization (bitsandbytes + ONNX Runtime) for 4x compression and 3x throughput (<200ms GPU latency).",
+        "Built end-to-end MLOps with Kubeflow, MLflow, and Triton Inference Server supporting 10x user growth and -30% cloud cost."
+      ]
+    },
+    {
+      "company": "Cambridge Judge Business School",
+      "role": "Research Associate",
+      "duration": "May 2023 - Sep 2023",
+      "start": "2023-05",
+      "end": "2023-09",
+      "location": "Remote",
+      "domains": ["genai", "agents", "nlp"],
+      "tech": ["Groq API", "DAG Agentic Workflow", "Shared Agent Memory", "NLP", "Prompt Engineering"],
+      "work": [
+        "Developed an AI-driven Startup Portal using Groq API for SWOT analysis (+40% decision efficiency).",
+        "Built a DAG-based agentic workflow with shared agent memory (-90% research effort, -44% tool calls) and parallel caching."
+      ]
+    }
+  ],
+  "genAi": {
+    "since": "2023-05",
+    "productionSystemsCount": 2,
+    "productionProjects": [
+      "Pibit AI Multi-Agentic Loss Run Extraction Pipeline",
+      "Pascal AI Labs DFR-Tracer (SEC 10-K Forensic Reconciliation)"
+    ]
+  },
+  "achievements": [
+    { "title": "Winner, Snowflake AI Hackathon", "detail": "First place in the Snowflake AI Hackathon." },
+    { "title": "Winner, Amex Decision Science Track", "detail": "Winner of the American Express Decision Science Track." },
+    { "title": "Deployed 2 Production-Level Agentic Systems", "detail": "Shipped multi-agentic document intelligence and forensic financial reconciliation systems to production." },
+    { "title": "B.Tech Research Project under Prof. Pabitra Mitra (CSE, IIT Kharagpur)", "detail": "Zero-shot Federated Learning for Intrusion Detection Systems (upcoming paper)." },
+    { "title": "Kaggle Expert", "detail": "Recognized Kaggle Expert on kaggle.com/jaysingh79." }
+  ],
+  "projects": [
+    {
+      "id": "agentic-commerce",
+      "name": "Agentic Commerce",
+      "summary": "A chat application with an end-to-end shopping experience, from product profiling to final payment.",
+      "repo": "https://github.com/JaySingh79/Agentic-Commerce",
+      "domains": ["genai", "agents", "e-commerce"],
+      "tech": ["LLM", "Multi-Agent", "Python", "Chat"]
+    },
+    {
+      "id": "transformer-from-scratch",
+      "name": "Transformer-Model-From-Scratch",
+      "summary": "Replication of the \"Attention Is All You Need\" paper from scratch.",
+      "repo": "https://github.com/JaySingh79/Transformer-Model-From-Scratch",
+      "domains": ["deep-learning", "nlp", "genai"],
+      "tech": ["PyTorch", "Transformers", "Self-Attention"]
+    },
+    {
+      "id": "rlhf-prototype",
+      "name": "Reinforcement Learning with Human Feedback Prototype",
+      "summary": "A prototype of a reward model and its working in RLHF on the Reward Bench dataset.",
+      "repo": "https://github.com/JaySingh79/RLHF-Prototype-Reward-Bench",
+      "domains": ["rl", "genai", "alignment"],
+      "tech": ["RLHF", "Reward Model", "PPO", "Reward Bench", "PyTorch"]
+    },
+    {
+      "id": "rnn-lstm-foundations",
+      "name": "RNN / LSTM Foundations",
+      "summary": "Implementation showing how RNN and LSTM function under the hood in plain Python code.",
+      "repo": "https://github.com/JaySingh79/RNN_LSTM-from-Scratch",
+      "domains": ["deep-learning", "nlp", "speech"],
+      "tech": ["Python", "RNN", "LSTM", "Sequence Modeling"]
+    },
+    {
+      "id": "semantic-llm-reranker",
+      "name": "Semantic and LLM based Search/Reranker",
+      "summary": "Semantic and LLM-based retrieval and reranking comparison against traditional search indexers and rankers.",
+      "repo": "https://github.com/JaySingh79/Semantic-and-LLM-based-Retrieval-Ranking",
+      "domains": ["genai", "rag", "search"],
+      "tech": ["Semantic Search", "LLM Reranking", "BM25", "Embeddings", "RAG"]
+    },
+    {
+      "id": "multi-agentic-interviewer",
+      "name": "Multi Agentic Interviewer",
+      "summary": "A multi-agentic resume parser and interviewer for real-time technical interviews.",
+      "repo": "https://github.com/JaySingh79/Agentic-Recruiter",
+      "domains": ["genai", "agents", "hr-tech", "speech"],
+      "tech": ["Multi-Agent", "Resume Parser", "LLM", "Real-Time Interview"]
+    }
+  ],
+  "skills": {
+    "mlAndAi": ["Python", "TensorFlow", "PyTorch", "LangGraph", "HuggingFace (Transformer Models)", "MCP Protocol"],
+    "dataAndBackend": ["pgvector", "FastAPI", "Django", "SQL"],
+    "mlopsAndCloud": ["Grafana", "OpenTelemetry", "MLflow", "AWS", "GCP", "Docker", "Kubernetes"],
+    "toolsAndWeb": ["GitHub", "Chrome DevTools", "PowerShell", "HTML", "CSS"]
+  },
+  "links": {
+    "website": "https://jaysingh.vercel.app",
+    "github": "https://github.com/JaySingh79",
+    "linkedin": "https://www.linkedin.com/in/jay-singh-data-scientist/",
+    "kaggle": "https://www.kaggle.com/jaysingh79",
+    "email": "jays.iitkgp@gmail.com"
+  },
+  "resumes": [
+    {
+      "type": "GenAI",
+      "url": "src/pdf/Jay_Resume_GenAI_DS_9_Nov.pdf",
+      "focus": "Generative AI, Production Agentic Systems, RAG, LLM Pipelines, Data Science"
+    },
+    {
+      "type": "DS+Speech",
+      "url": "src/pdf/Resume ML_Vision_9_Nov.pdf",
+      "focus": "Data Science, Speech, Vision, Deep Learning, Production ML"
+    },
+    {
+      "type": "DS+RL",
+      "url": "src/pdf/Resume ML_Vision_RL_PPO_9_Nov.pdf",
+      "focus": "Data Science, Reinforcement Learning (RL, PPO, RLHF), Vision, Deep Learning"
+    }
+  ]
+}

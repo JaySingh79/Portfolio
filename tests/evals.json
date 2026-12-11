@@ -1,0 +1,19 @@
+[
+  { "prompt": "Who is Jay Singh and what is his educational background?", "expectedTool": "get_profile", "expectedArgs": {} },
+  { "prompt": "How many years of GenAI production experience does Jay have?", "expectedTool": "get_work_experience", "expectedArgs": {} },
+  { "prompt": "Where did Jay work as a Data Scientist or intern?", "expectedTool": "get_work_experience", "expectedArgs": {} },
+  { "prompt": "What hackathons or awards has Jay won?", "expectedTool": "get_achievements", "expectedArgs": {} },
+  { "prompt": "What are Jay's technical skills and MLOps stack?", "expectedTool": "get_skills", "expectedArgs": {} },
+  { "prompt": "Give me all of Jay's social and developer profile links.", "expectedTool": "get_social_handles", "expectedArgs": {} },
+  { "prompt": "What is Jay's GitHub profile and repositories?", "expectedTool": "get_github", "expectedArgs": {} },
+  { "prompt": "Find Jay's LinkedIn URL.", "expectedTool": "get_linkedin", "expectedArgs": {} },
+  { "prompt": "What is Jay's Kaggle profile?", "expectedTool": "get_kaggle", "expectedArgs": {} },
+  { "prompt": "How can I contact Jay?", "expectedTool": "get_contact", "expectedArgs": {} },
+  { "prompt": "List Jay's reinforcement learning projects.", "expectedTool": "list_projects", "expectedArgs": { "domain": "rl" } },
+  { "prompt": "Search Jay's portfolio for LangGraph or pgvector.", "expectedTool": "search_portfolio", "expectedArgs": { "query": "LangGraph pgvector" } },
+  { "prompt": "Which of Jay's projects match a company building recruiting interview agents?", "expectedTool": "best_match_works", "expectedArgs": { "company_description": "recruiting interview agents" } },
+  { "prompt": "Open Jay's GenAI resume.", "expectedTool": "open_resume", "expectedArgs": { "type": "GenAI" } },
+  { "prompt": "Open his speech-focused resume.", "expectedTool": "open_resume", "expectedArgs": { "type": "DS+Speech" } },
+  { "prompt": "Open his RL resume.", "expectedTool": "open_resume", "expectedArgs": { "type": "DS+RL" } },
+  { "prompt": "Scroll down to the projects section.", "expectedTool": "navigate_to_section", "expectedArgs": { "section": "projects" } }
+]
